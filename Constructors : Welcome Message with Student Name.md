@@ -34,5 +34,8 @@ Enter student name: Hafeel
 This is non-parameterized constructor
 
 Welcome Hafeel
+
+<img width="492" height="217" alt="Screenshot 2026-12-19 195222" src="https://github.com/user-attachments/assets/cb98c7c1-3efe-4621-8338-d10516da408a" />
+
 ## Result
 Thus, the Python program to create a Student class using a default constructor and display a welcome message was executed successfully.
