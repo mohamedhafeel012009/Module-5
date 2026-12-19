@@ -41,5 +41,8 @@ del obj
 Alive
 
 Object is destroyed
+
+<img width="265" height="162" alt="Screenshot 2026-12-19 195542" src="https://github.com/user-attachments/assets/0f78e7a1-fba4-42ec-8816-2318ee9848a1" />
+
 ## Result
 Thus, the Python program to demonstrate a destructor using the __del__() method was executed successfully.
