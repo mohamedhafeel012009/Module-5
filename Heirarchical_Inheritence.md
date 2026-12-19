@@ -147,5 +147,8 @@ Patient ID: P101
 
 Disease: Fever
 
+
+<img width="411" height="457" alt="Screenshot 2026-12-19 195638" src="https://github.com/user-attachments/assets/744ad687-b07a-403e-b42f-b50799c9b190" />
+
 ## Result
 Thus, the Python program to demonstrate hierarchical inheritance using the base class Details and derived classes Employee and Patient was executed successfully.
