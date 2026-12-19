@@ -68,5 +68,8 @@ Subtraction: 10
 
 Division: 2.0
 
+
+<img width="331" height="285" alt="Screenshot 2026-12-19 195957" src="https://github.com/user-attachments/assets/c3ad5ef2-3285-495b-9425-bc4f6b4f9fe0" />
+
 ## Result
 Thus, the Python program to perform addition, subtraction and division using multiple inheritance was executed successfully.
