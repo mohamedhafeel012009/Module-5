@@ -95,5 +95,8 @@ Age: 18
 
 Location: Villupuram
 
+
+<img width="352" height="282" alt="Screenshot 2026-12-19 195929" src="https://github.com/user-attachments/assets/07b83e6b-ad62-4919-ace6-35213bd1ea48" />
+
 ## Result
 Thus, the Python program to demonstrate multilevel inheritance and display a person's name, age, and location was executed successfully.
